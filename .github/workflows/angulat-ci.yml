@@ -32,7 +32,7 @@ jobs:
       - name: Upload dist folder
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist/todolist-cicd/browser # ✅ must point to your Angular build output
+          path: dist/todolist
 
   deploy:
     environment:
